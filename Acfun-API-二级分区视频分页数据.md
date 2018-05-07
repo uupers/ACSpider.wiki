@@ -36,11 +36,17 @@
                 "coverImage": "封面链接",
                 "channelId": "二级分区编号",
                 "viewCount": "播放数",
-                "username": "用户名",
+                "username": "up的用户名",
                 "contributeTime": "投稿时间",
                 "videoId": "视频编号？",
-                "viewCount": "播放数",
-                "viewCount": "播放数"
+                "userAvatar": "up头像链接",
+                "verified": "未知？",
+                "contributeTimeFormat": "文本化投稿时间",
+                "viewCountFormat": "文本化播放数",
+                "commentCountFormat": "文本化评论数",
+                "link": "视频源链接",
+                "userUrl": "up个人空间链接",
+                "contributeTimeFormat2": "文本化投稿时间2"
             }
 
         ],
