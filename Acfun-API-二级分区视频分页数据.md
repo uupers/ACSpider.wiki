@@ -1,7 +1,7 @@
  `http://www.acfun.cn/list/getlist?channelId={channelId}&sort={sort}&pageNo={pageNo}`
 
 输入：
-* channelId: 二级分区编号 (参见“二级分区对应表”)
+* channelId: 二级分区编号 (参见“二级分区对应表”,不能应用于文章区)
 * sort: 排序方式
   * 0 => 投稿时间降序
   * 1 => 播放数降序
